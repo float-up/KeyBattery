@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+.build/
+*.app
+*.dSYM/
+*.icns
+*.iconset/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift / Xcode
+.swiftpm/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
