@@ -2,6 +2,12 @@
 
 极简 macOS 原生菜单栏蓝牙键盘（外设）电量显示工具，纯 Swift + AppKit + IOKit，零第三方依赖。
 
+## 效果预览
+
+<p>
+  <img src="assets/screenshot.jpg" width="352" alt="KeyBattery 菜单栏与下拉列表预览" />
+</p>
+
 ## 特性
 - **原生事件驱动**：通过 IOKit `IOPSCopyPowerSourcesByType` + 系统电源变更通知实时更新，不轮询起 `pmset` 子进程，无需额外蓝牙隐私授权。
 - **精准识别键盘**：结合 IORegistry HID `PhysicalDeviceUniqueID` 与 `PrimaryUsagePage/PrimaryUsage`，即使键盘未上报 `Accessory Category`（如 Keychron Z11 Ultra 8K）也能正确识别。
